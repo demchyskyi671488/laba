@@ -1,0 +1,27 @@
+
+print("Hello, World!")
+print("-" * 40)
+
+age = 25                     
+temperature = 36.6           
+name = "Арсен"          
+is_active = True              
+
+
+print(f"Змінна: age | Значення: {age} | Тип: {type(age)}")
+print(f"Змінна: temperature | Значення: {temperature} | Тип: {type(temperature)}")
+print(f"Змінна: name | Значення: {name} | Тип: {type(name)}")
+print(f"Змінна: is_active | Значення: {is_active} | Тип: {type(is_active)}")
+print("-" * 40)
+
+
+a = 10
+b = 3
+
+sum_result = a + b      
+is_greater = a > b      
+logical_check = (a > 5) and (b < 5)  
+
+
+print(f"Арифметична операція (a + b): {sum_result}")
+print(f"Операція порівняння (a > b): {is_greater}")
